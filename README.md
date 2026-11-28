@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-Hi there! I'm a passionate learner exploring **programming** **technology**. I enjoy solving problems and bugs.
+Hi there! I'm a passionate learner exploring **programming** and **technology**. I enjoy solving problems and bugs.
 
 # 💻 Tech Stack:
 
